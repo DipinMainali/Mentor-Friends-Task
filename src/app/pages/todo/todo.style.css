@@ -1,0 +1,341 @@
+.todo-wrapper {
+  width: 100%;
+}
+
+.todo-entry-panel {
+  width: min(1200px, 95%);
+  margin: 1.2rem auto 0.6rem;
+  border-radius: 16px;
+  border: 1px solid
+    color-mix(in srgb, var(--color-border-default) 70%, var(--color-link) 30%);
+  background: linear-gradient(
+    120deg,
+    color-mix(in srgb, var(--color-surface) 88%, var(--color-link) 12%) 0%,
+    color-mix(in srgb, var(--color-surface) 92%, var(--color-success) 8%) 100%
+  );
+  padding: 1rem 1.2rem;
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--color-link) 16%, transparent);
+}
+
+.todo-entry-panel h1 {
+  margin: 0.3rem 0;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+}
+
+.todo-entry-panel p {
+  margin: 0.3rem 0 0;
+}
+
+.todo-entry-pill {
+  display: inline-block;
+  border: 1px solid var(--color-info-border);
+  border-radius: 999px;
+  background-color: var(--color-info-bg);
+  color: var(--color-info-text);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+}
+
+.flex-container {
+  display: grid;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.todo-form-container {
+  min-width: 520px;
+  box-shadow: 0 6px 16px color-mix(in srgb, var(--color-link) 10%, transparent);
+}
+
+.todo-form-shell {
+  border: 1px solid
+    color-mix(in srgb, var(--color-border-default) 75%, var(--color-link) 25%);
+  border-radius: 16px;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--color-surface) 96%, var(--color-link) 4%) 0%,
+    var(--color-surface) 100%
+  );
+  padding: 1.25rem;
+}
+
+.todo-form-header {
+  margin-bottom: 0.8rem;
+}
+
+.todo-form-kicker {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-link);
+  margin-bottom: 0.3rem;
+}
+
+.todo-form-header h2 {
+  margin: 0;
+  font-size: clamp(1.15rem, 2vw, 1.6rem);
+}
+
+.todo-form-subtitle {
+  margin: 0.4rem 0 0;
+  color: color-mix(
+    in srgb,
+    var(--color-text-primary) 75%,
+    var(--color-surface) 25%
+  );
+}
+
+.todo-form {
+  margin-top: 1rem;
+}
+
+.todo-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem 0.9rem;
+}
+
+.todo-form-field {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.todo-form-field-wide {
+  grid-column: 1 / -1;
+}
+
+.todo-form-field label {
+  width: auto;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.todo-form-field input,
+.todo-form-field select {
+  min-height: 42px;
+  padding: 0.62rem 0.7rem;
+  border-radius: 0.55rem;
+  border: 1px solid var(--color-border-default);
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+}
+
+.todo-form-field input:focus,
+.todo-form-field select:focus {
+  outline: none;
+  border-color: var(--color-link);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-link) 20%, transparent);
+}
+
+.todo-form-hint {
+  margin-top: 0.85rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.55rem;
+  border: 1px dashed var(--color-info-border);
+  background-color: var(--color-info-bg);
+  color: var(--color-info-text);
+  font-size: 0.86rem;
+}
+
+.todo-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.55rem;
+  margin-top: 0.45rem;
+}
+
+.todo-form-actions .btn {
+  min-width: 120px;
+}
+
+.todo-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.todo-filter-bar select,
+.todo-form-container select {
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  border: 1px solid var(--color-border-default);
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+}
+
+.todo-message {
+  min-height: 20px;
+  margin: 0.5rem 0;
+  font-size: 0.95rem;
+}
+
+.todo-message-success {
+  color: var(--color-success);
+}
+
+.todo-message-error {
+  color: var(--color-danger);
+}
+
+.btn {
+  padding: 0.65rem 1rem;
+  border-radius: 0.25rem;
+  border: 1px solid transparent;
+  text-align: center;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--color-action-primary-bg);
+  color: var(--color-action-primary-text);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--color-action-primary-bg-hover);
+}
+
+.btn-secondary {
+  background-color: var(--color-info-bg);
+  color: var(--color-info-text);
+  border: 1px solid var(--color-info-border);
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background-color: var(--color-info-border);
+}
+
+.btn-danger {
+  background-color: var(--color-danger-bg);
+  color: var(--color-danger-text);
+  border: 1px solid var(--color-danger-border);
+}
+
+.btn-danger:hover,
+.btn-danger:focus {
+  background-color: var(--color-danger-border);
+}
+
+table {
+  width: min(1200px, 95%);
+  border-collapse: collapse;
+  margin: 0 auto;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px color-mix(in srgb, var(--color-link) 10%, transparent);
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid var(--color-border-default);
+  text-align: center;
+}
+
+th {
+  color: var(--color-text-primary);
+  background-color: color-mix(
+    in srgb,
+    var(--color-surface) 88%,
+    var(--color-link) 12%
+  );
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.85rem;
+  border: 1px solid transparent;
+  text-transform: capitalize;
+}
+
+.badge-info {
+  background-color: var(--color-info-bg);
+  border-color: var(--color-info-border);
+  color: var(--color-info-text);
+}
+
+.badge-warning {
+  background-color: var(--color-warning-bg);
+  border-color: var(--color-warning-border);
+  color: var(--color-warning-text);
+}
+
+.badge-danger {
+  background-color: var(--color-danger-bg);
+  border-color: var(--color-danger-border);
+  color: var(--color-danger-text);
+}
+
+.badge-success {
+  background-color: color-mix(
+    in srgb,
+    var(--color-success) 20%,
+    var(--color-surface) 80%
+  );
+  border-color: var(--color-success);
+  color: var(--color-text-primary);
+}
+
+.todo-view-card {
+  width: min(500px, 95%);
+  margin: 1rem auto 0;
+  text-align: left;
+  padding: 1rem;
+  border: 1px solid var(--color-border-default);
+  border-radius: 0.5rem;
+  background-color: var(--color-surface);
+}
+
+.todo-view-card h3 {
+  margin-bottom: 0.6rem;
+}
+
+.todo-view-card p {
+  margin: 0.4rem 0;
+}
+
+@media (max-width: 900px) {
+  .todo-form-container {
+    min-width: auto;
+    width: 95%;
+  }
+
+  .todo-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .todo-form-field-wide {
+    grid-column: auto;
+  }
+
+  .todo-form-actions {
+    justify-content: stretch;
+  }
+
+  .todo-form-actions .btn {
+    flex: 1;
+  }
+
+  table {
+    font-size: 0.92rem;
+  }
+
+  .todo-entry-panel {
+    width: 95%;
+  }
+}

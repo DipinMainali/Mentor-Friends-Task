@@ -1,0 +1,61 @@
+:root {
+  --silver: #cdcdce;
+  --medium-jungle: #22b04c;
+  --white: #ffffff;
+  --true-cobalt: #2b3381;
+
+  /* Semantic design tokens */
+  --color-success: var(--medium-jungle);
+  --color-link: var(--true-cobalt);
+  --color-link-hover: var(--color-success);
+  --color-text-primary: var(--true-cobalt);
+  --color-text-inverse: var(--white);
+  --color-border-default: var(--silver);
+  --color-surface: var(--white);
+  --color-surface-muted: var(--silver);
+  --color-action-primary-bg: var(--color-success);
+  --color-action-primary-bg-hover: var(--true-cobalt);
+  --color-action-primary-text: var(--white);
+
+  /* Semantic state tokens (palette-derived) */
+  --color-info: #5b63a1;
+  --color-warning: #92a890;
+  --color-danger: #222965;
+
+  --color-info-bg: #eff0f8;
+  --color-warning-bg: #f2f5f2;
+  --color-danger-bg: #eceef6;
+  --color-info-border: #b7bcda;
+  --color-warning-border: #bfcdbd;
+  --color-danger-border: #aeb4d3;
+  --color-info-text: #2b3381;
+  --color-warning-text: #2b3381;
+  --color-danger-text: #222965;
+
+  /* Legacy aliases (kept for backward compatibility) */
+  --primary-color: var(--color-action-primary-bg);
+  --primary-color__hover: var(--color-action-primary-bg-hover);
+  --border-color: var(--color-border-default);
+  --text-color: var(--color-text-primary);
+  --surface-color: var(--color-surface);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+}
+
+.no-page {
+  display: grid;
+  height: 100vh;
+  justify-content: center;
+  align-content: center;
+  gap: 1rem;
+  text-align: center;
+}
